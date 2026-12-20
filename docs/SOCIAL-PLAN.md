@@ -21,8 +21,9 @@
 > 你家茶几上真的能长出一棵圣诞树🎄
 > 戴上 PICO，看一眼礼物它就自己拆开——弹出的是 80 年代机甲老玩具！
 > 拆完还有一条星鲸从你房间游过去🐋
-> 这是用 AI 写出来的 MR 空间应用，现在 PICO Vibe Lab 就能下载
-> #PICO×TRAE 圣诞空间奇境 #圣诞雪屋 #MR #PICO
+> 这是用 AI 写出来的 MR 空间应用，所有 3D 模型都是 VizFun 图生 3D 做的，零建模代码
+> 现在 PICO Vibe Lab 就能下载
+> #PICO×TRAE 圣诞空间奇境 #圣诞雪屋 #MR #PICO #VizFun
 
 ### 小红书（标题党 + 干货拆解，正文分段）
 
@@ -37,9 +38,10 @@
 > 💌 每个机甲带一句圣诞祝福，收集进心愿单
 > 🐋 全拆完会触发隐藏彩蛋：星鲸从你房间里游过去
 >
+> 划重点：**全部 3D 模型（6 个 80s 机甲 + 圣诞树）都是 VizFun 的图生 3D 做的**——文生图出概念图 → VizFun 图生 3D 直接出模型 → Blender 减面到 4000 面/个，一行建模代码没写。
 > 技术上最惊喜的是 MR 虚实同框——雪屋落在你家茶几旁边，雪花飘在真实空间里。
-> 全部模型也是 AI 生成的（文生图→图生 3D→Blender 减面），代码已开源，仓库见评论区。
-> #PICO×TRAE 圣诞空间奇境 #VibeCoding #PICO #MR体验
+> 代码已开源，仓库见评论区。
+> #PICO×TRAE 圣诞空间奇境 #VibeCoding #PICO #MR体验 #VizFun
 
 ### B 站（横版，偏技术向）
 
@@ -48,10 +50,11 @@
 > 简介：
 > 不写一行代码，全程和 AI 对话，做出一个已上架 PICO Vibe Lab 的 MR 空间应用。
 > 00:00 玩法展示：注视拆礼物 / 80s 机甲 / 星鲸彩蛋
-> 02:00 Vibe Coding 过程：文生图 → 图生 3D → Blender 减面 → Kotlin Spatial SDK
+> 02:00 Vibe Coding 过程：文生图 → VizFun 图生 3D → Blender 减面 → Kotlin Spatial SDK
 > 05:00 MR 虚实同框实现与真机演示
+> 所有 3D 模型均由 VizFun 的图生 3D 生成，感谢 VizFun 的支持
 > 开源仓库 + Vibe Lab 下载链接见置顶评论。
-> #PICO×TRAE 圣诞空间奇境
+> #PICO×TRAE 圣诞空间奇境 #VizFun
 
 ### 视频号（亲情向、克制）
 
