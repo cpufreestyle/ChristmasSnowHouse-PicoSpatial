@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.trae.pico.christmas.app-release-45:/drawable_icon_3d_layer_1.png.flat",
+        "source": "com.trae.pico.christmas.app-main-46:/drawable/icon_3d_layer_1.png"
+    },
+    {
+        "merged": "com.trae.pico.christmas.app-release-45:/drawable_icon_3d_layer_0.png.flat",
+        "source": "com.trae.pico.christmas.app-main-46:/drawable/icon_3d_layer_0.png"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/drawable_icon_3d_layer_0.png.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/drawable/icon_3d_layer_0.png"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/raw_whale.wav.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/raw/whale.wav"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/drawable_icon_3d_layer_1.png.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/drawable/icon_3d_layer_1.png"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/raw_bridge.wav.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/raw/bridge.wav"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/xml_backup_rules.xml.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/raw_stardust.ogg.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/raw/stardust.ogg"
+    },
+    {
+        "merged": "com.trae.pico.christmas.app-release-45:/drawable_icon_3d_sdf_0.png.flat",
+        "source": "com.trae.pico.christmas.app-main-46:/drawable/icon_3d_sdf_0.png"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/drawable_icon_3d_sdf_1.png.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/drawable/icon_3d_sdf_1.png"
+    },
+    {
+        "merged": "com.trae.pico.christmas.app-release-45:/mipmap-xxxhdpi_ic_spatial_launcher.png.flat",
+        "source": "com.trae.pico.christmas.app-main-46:/mipmap-xxxhdpi/ic_spatial_launcher.png"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/drawable_ic_launcher_foreground.png.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/drawable/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/mipmap-xxxhdpi_ic_spatial_launcher.png.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/mipmap-xxxhdpi/ic_spatial_launcher.png"
+    },
+    {
+        "merged": "com.trae.pico.christmas.app-release-45:/drawable_icon_3d_sdf_1.png.flat",
+        "source": "com.trae.pico.christmas.app-main-46:/drawable/icon_3d_sdf_1.png"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/raw_bell.wav.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/raw/bell.wav"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/drawable_icon_3d_sdf_0.png.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/drawable/icon_3d_sdf_0.png"
+    },
+    {
+        "merged": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-release-45:/raw_train.wav.flat",
+        "source": "/Users/a1-6/.gradle/daemon/8.13/com.trae.pico.christmas.app-main-46:/raw/train.wav"
+    }
+]

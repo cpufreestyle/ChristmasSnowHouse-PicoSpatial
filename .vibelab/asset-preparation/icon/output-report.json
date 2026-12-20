@@ -1,0 +1,205 @@
+{
+  "stage": "outputs",
+  "status": "REVIEW",
+  "inputs": [
+    {
+      "index": 0,
+      "path": "/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/.vibelab/asset-preparation/icon/background.png",
+      "sha256": "72456b08a49b4422d1dd338ef7cea51975684476eb12fb851292d6095cce22ec",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaRange": [
+        255,
+        255
+      ],
+      "transparentPixels": 0,
+      "partialPixels": 0,
+      "opaquePixels": 1048576,
+      "transparentRatio": 0.0,
+      "visibleRatio": 1.0,
+      "visibleBounds": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "cornerAlpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "compositeContribution": 0.8387422561645508
+    },
+    {
+      "index": 1,
+      "path": "/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/.vibelab/asset-preparation/icon/foreground.png",
+      "sha256": "b29977079d9774cf32fa4a925564a4e43eda25649ef63bdc9dcc7e601b21e4c0",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 757914,
+      "partialPixels": 123906,
+      "opaquePixels": 166756,
+      "transparentRatio": 0.7228031158447266,
+      "visibleRatio": 0.27719688415527344,
+      "visibleBounds": [
+        221,
+        167,
+        803,
+        856
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "compositeContribution": 0.23326778411865234
+    }
+  ],
+  "sdfs": [
+    {
+      "index": 0,
+      "path": "/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/res/drawable/icon_3d_sdf_0.png",
+      "sha256": "2bf78185e4a1975aca2b77e2ff831cbd3d2b0f7b28931fe020730e50bc96b748",
+      "alphaSha256": "f5fb04aa5b882706b9309e885f19477261336ef76a150c3b4d3489dfac3953ec",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaRange": [
+        255,
+        255
+      ],
+      "transparentPixels": 0,
+      "partialPixels": 0,
+      "opaquePixels": 1048576,
+      "transparentRatio": 0.0,
+      "visibleRatio": 1.0,
+      "visibleBounds": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "cornerAlpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "expectedBounds": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "coverageDrift": 0.0,
+      "outsidePixels": 0,
+      "missingPixels": 0
+    },
+    {
+      "index": 1,
+      "path": "/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/res/drawable/icon_3d_sdf_1.png",
+      "sha256": "ce0a4b6d1cfe49afd7b4740cde124751c3d46aca2444558f6b07dffcc1b2a871",
+      "alphaSha256": "1331bec6588628c7342d6f8d27fc9b02bfbbcb0f51b37305327172721414addc",
+      "size": [
+        1024,
+        1024
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "transparentPixels": 877052,
+      "partialPixels": 70640,
+      "opaquePixels": 100884,
+      "transparentRatio": 0.8364219665527344,
+      "visibleRatio": 0.16357803344726562,
+      "visibleBounds": [
+        229,
+        194,
+        795,
+        842
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expectedBounds": [
+        221,
+        167,
+        803,
+        856
+      ],
+      "coverageDrift": 0.38833765679724214,
+      "outsidePixels": 0,
+      "missingPixels": 112875
+    }
+  ],
+  "comparisons": [
+    {
+      "layers": [
+        0,
+        1
+      ],
+      "shapeDifference": 0.7228031158447266,
+      "sameSdfAlpha": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    {
+      "code": "SDF_COVERAGE",
+      "message": "Inspect the SDF overlay: coverage differs beyond the edge margin.",
+      "index": 1,
+      "ratio": 0.38833765679724214
+    }
+  ],
+  "policy": {
+    "sdfSize": 1024,
+    "alphaCeiling": 200,
+    "edgeMarginPixels": 2,
+    "materialDrift": 0.05
+  },
+  "fallback": {
+    "path": "/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/res/mipmap-xxxhdpi/ic_spatial_launcher.png",
+    "sha256": "519a26aa4443a9871a5c901b6338c97ade9ef8004440b2b793e7723c1ecfb344",
+    "size": [
+      1024,
+      1024
+    ],
+    "alphaRange": [
+      255,
+      255
+    ],
+    "transparentPixels": 0,
+    "partialPixels": 0,
+    "opaquePixels": 1048576,
+    "transparentRatio": 0.0,
+    "visibleRatio": 1.0,
+    "visibleBounds": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "cornerAlpha": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "compositeDifference": 0.0
+  }
+}

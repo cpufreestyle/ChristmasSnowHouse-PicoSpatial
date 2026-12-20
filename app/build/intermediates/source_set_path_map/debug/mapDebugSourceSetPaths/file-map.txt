@@ -1,0 +1,49 @@
+com.trae.pico.christmas.app-foundation-0 /Users/a1-6/.gradle/caches/8.13/transforms/01cac863537014317b1923a5eeffcb1e/transformed/foundation/res
+com.trae.pico.christmas.app-tracing-1.2.0-1 /Users/a1-6/.gradle/caches/8.13/transforms/02f2a56f744c5502ebd7631276bbe2ce/transformed/tracing-1.2.0/res
+com.trae.pico.christmas.app-core-runtime-2.2.0-2 /Users/a1-6/.gradle/caches/8.13/transforms/043079fd8f463b42774f82b36cf4820f/transformed/core-runtime-2.2.0/res
+com.trae.pico.christmas.app-savedstate-3 /Users/a1-6/.gradle/caches/8.13/transforms/0e28e9668cfef28df32fdee44518ca74/transformed/savedstate/res
+com.trae.pico.christmas.app-lifecycle-process-2.10.0-4 /Users/a1-6/.gradle/caches/8.13/transforms/115b791e4beced4c3a5785d15a81d8a3/transformed/lifecycle-process-2.10.0/res
+com.trae.pico.christmas.app-fragment-1.8.9-5 /Users/a1-6/.gradle/caches/8.13/transforms/173de775263ebb22a26bd38007db794b/transformed/fragment-1.8.9/res
+com.trae.pico.christmas.app-activity-compose-1.10.1-6 /Users/a1-6/.gradle/caches/8.13/transforms/19b8dc998ca3761b70bddef7dc291b7c/transformed/activity-compose-1.10.1/res
+com.trae.pico.christmas.app-emoji2-views-helper-1.4.0-7 /Users/a1-6/.gradle/caches/8.13/transforms/2297e4dcda578d658dd8a9430123c511/transformed/emoji2-views-helper-1.4.0/res
+com.trae.pico.christmas.app-savedstate-ktx-1.4.0-8 /Users/a1-6/.gradle/caches/8.13/transforms/243748da7ec9e24f89b8be7002b31f20/transformed/savedstate-ktx-1.4.0/res
+com.trae.pico.christmas.app-customview-poolingcontainer-1.0.0-9 /Users/a1-6/.gradle/caches/8.13/transforms/25bffb73799093e2487b4d81c3062b58/transformed/customview-poolingcontainer-1.0.0/res
+com.trae.pico.christmas.app-core-ktx-1.16.0-10 /Users/a1-6/.gradle/caches/8.13/transforms/2610c201c295f8f946e95141d03ecb08/transformed/core-ktx-1.16.0/res
+com.trae.pico.christmas.app-material-1.0.0-11 /Users/a1-6/.gradle/caches/8.13/transforms/35d8da5f249230163a6ec89acdb1024e/transformed/material-1.0.0/res
+com.trae.pico.christmas.app-window-1.5.0-12 /Users/a1-6/.gradle/caches/8.13/transforms/3c01efc706447038444058a30a66deb9/transformed/window-1.5.0/res
+com.trae.pico.christmas.app-core-viewtree-1.0.0-13 /Users/a1-6/.gradle/caches/8.13/transforms/3f363850bbd130b5a9bec52a22be10dd/transformed/core-viewtree-1.0.0/res
+com.trae.pico.christmas.app-design-6.3.4-14 /Users/a1-6/.gradle/caches/8.13/transforms/46b798fa331ff21542d0e241ae52cd0b/transformed/design-6.3.4/res
+com.trae.pico.christmas.app-ui-tooling-15 /Users/a1-6/.gradle/caches/8.13/transforms/4d50d8203bb7e1301258a8329e4db14f/transformed/ui-tooling/res
+com.trae.pico.christmas.app-profileinstaller-1.4.0-16 /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/res
+com.trae.pico.christmas.app-runtime-saveable-17 /Users/a1-6/.gradle/caches/8.13/transforms/57f8947f89fbfffee50b130d3b6b22e5/transformed/runtime-saveable/res
+com.trae.pico.christmas.app-graphics-path-1.0.1-18 /Users/a1-6/.gradle/caches/8.13/transforms/5c6378efe561045b4e3b40b996177d10/transformed/graphics-path-1.0.1/res
+com.trae.pico.christmas.app-lifecycle-viewmodel-19 /Users/a1-6/.gradle/caches/8.13/transforms/639ab6e6b606565fbfd9f08c4e4815bd/transformed/lifecycle-viewmodel/res
+com.trae.pico.christmas.app-lifecycle-livedata-core-2.10.0-20 /Users/a1-6/.gradle/caches/8.13/transforms/6501afacae672a17ce672d2682175b8f/transformed/lifecycle-livedata-core-2.10.0/res
+com.trae.pico.christmas.app-lifecycle-livedata-core-ktx-2.10.0-21 /Users/a1-6/.gradle/caches/8.13/transforms/675bc4fd84dd9f228b80ae7a143ab4e6/transformed/lifecycle-livedata-core-ktx-2.10.0/res
+com.trae.pico.christmas.app-appcompat-1.6.1-22 /Users/a1-6/.gradle/caches/8.13/transforms/6bf531cb0e97b5d9f97d09f2aa8be649/transformed/appcompat-1.6.1/res
+com.trae.pico.christmas.app-ui-text-23 /Users/a1-6/.gradle/caches/8.13/transforms/6c7e67fd6a364dd32227d592cfb71aff/transformed/ui-text/res
+com.trae.pico.christmas.app-fragment-compose-1.8.9-24 /Users/a1-6/.gradle/caches/8.13/transforms/6ccec65109ef40e78c5535957e595051/transformed/fragment-compose-1.8.9/res
+com.trae.pico.christmas.app-activity-ktx-1.10.1-25 /Users/a1-6/.gradle/caches/8.13/transforms/6fb61aaea501768b18f4b1e8bb5680c9/transformed/activity-ktx-1.10.1/res
+com.trae.pico.christmas.app-ui-graphics-26 /Users/a1-6/.gradle/caches/8.13/transforms/71431adc0daeef99694be8efef995e07/transformed/ui-graphics/res
+com.trae.pico.christmas.app-lifecycle-runtime-27 /Users/a1-6/.gradle/caches/8.13/transforms/86961461d62346027ac4d83a8d55da4c/transformed/lifecycle-runtime/res
+com.trae.pico.christmas.app-core-1.16.0-28 /Users/a1-6/.gradle/caches/8.13/transforms/9658666d4d2177665ac4fc1eee4c0ff9/transformed/core-1.16.0/res
+com.trae.pico.christmas.app-annotation-experimental-1.4.1-29 /Users/a1-6/.gradle/caches/8.13/transforms/b13ec31de77ba086b76c6bef924c6fdf/transformed/annotation-experimental-1.4.1/res
+com.trae.pico.christmas.app-emoji2-1.4.0-30 /Users/a1-6/.gradle/caches/8.13/transforms/b7ac3f799ede18d4311e79db69d96afc/transformed/emoji2-1.4.0/res
+com.trae.pico.christmas.app-ui-31 /Users/a1-6/.gradle/caches/8.13/transforms/ce5fdbb42c9fbb0d5dbb378ecabcf178/transformed/ui/res
+com.trae.pico.christmas.app-startup-runtime-1.1.1-32 /Users/a1-6/.gradle/caches/8.13/transforms/d20d2277cf684980bab947293429e3c6/transformed/startup-runtime-1.1.1/res
+com.trae.pico.christmas.app-lifecycle-viewmodel-ktx-2.10.0-33 /Users/a1-6/.gradle/caches/8.13/transforms/d29f9597a19b1396284c1aa0ff1efa11/transformed/lifecycle-viewmodel-ktx-2.10.0/res
+com.trae.pico.christmas.app-fragment-ktx-1.8.9-34 /Users/a1-6/.gradle/caches/8.13/transforms/d945262e92eafd11f6e37e65e0b5bf4a/transformed/fragment-ktx-1.8.9/res
+com.trae.pico.christmas.app-material-ripple-1.0.0-35 /Users/a1-6/.gradle/caches/8.13/transforms/e4f9671ab5c15b0997be6a5379740efc/transformed/material-ripple-1.0.0/res
+com.trae.pico.christmas.app-transition-1.6.0-36 /Users/a1-6/.gradle/caches/8.13/transforms/f0321c704fd48684b208f135238c6fae/transformed/transition-1.6.0/res
+com.trae.pico.christmas.app-lifecycle-livedata-2.10.0-37 /Users/a1-6/.gradle/caches/8.13/transforms/f23bfd57c8520fe8298406abadd7b180/transformed/lifecycle-livedata-2.10.0/res
+com.trae.pico.christmas.app-appcompat-resources-1.6.1-38 /Users/a1-6/.gradle/caches/8.13/transforms/f63fcb6750c9b4b19412a52e3b19efd8/transformed/appcompat-resources-1.6.1/res
+com.trae.pico.christmas.app-material-icons-core-1.0.0-39 /Users/a1-6/.gradle/caches/8.13/transforms/f70c360684a55bd0a095281d66965334/transformed/material-icons-core-1.0.0/res
+com.trae.pico.christmas.app-activity-1.10.1-40 /Users/a1-6/.gradle/caches/8.13/transforms/f8c047d3fbab0267d3c419abda6d0417/transformed/activity-1.10.1/res
+com.trae.pico.christmas.app-pngs-41 /Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/build/generated/res/pngs/debug
+com.trae.pico.christmas.app-resValues-42 /Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/build/generated/res/resValues/debug
+com.trae.pico.christmas.app-updated_navigation_xml-43 /Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/build/generated/updated_navigation_xml/debug
+com.trae.pico.christmas.app-packageDebugResources-44 /Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.trae.pico.christmas.app-packageDebugResources-45 /Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.trae.pico.christmas.app-debug-46 /Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.trae.pico.christmas.app-debug-47 /Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/debug/res
+com.trae.pico.christmas.app-main-48 /Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/res

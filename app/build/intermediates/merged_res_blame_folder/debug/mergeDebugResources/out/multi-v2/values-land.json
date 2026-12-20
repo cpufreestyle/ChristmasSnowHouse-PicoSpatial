@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.trae.pico.christmas.app-mergeDebugResources-43:/values-land/values-land.xml",
+            "map": [
+                {
+                    "source": "/Users/a1-6/.gradle/caches/8.13/transforms/6bf531cb0e97b5d9f97d09f2aa8be649/transformed/appcompat-1.6.1/res/values-land/values-land.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,125,196",
+                        "endColumns": "69,70,67",
+                        "endOffsets": "120,191,259"
+                    }
+                }
+            ]
+        }
+    ]
+}

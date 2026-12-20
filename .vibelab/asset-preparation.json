@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-16T09:19:00Z",
+  "image_acquisition_mode": "agent-captured",
+  "publish_video_acquisition_mode": "agent-captured",
+  "icon_artwork_authorization": "agent-created",
+  "capture_context": {
+    "target": "emulator",
+    "tool": "PICO Emulator 6.3.0 + emulator Test Server synthetic hand gestures",
+    "raw_originals": "raw/demo-take3-raw.mp4"
+  },
+  "roles": {
+    "landscape_poster": {
+      "role": "landscape_poster",
+      "acquisition_mode": "agent-captured",
+      "status": "final_validated",
+      "source": {
+        "alias": "runtime-frame-at-39s-from-demo-take3-raw",
+        "sha256": "3c9426dfbabb43b5a25c21c43ac01ccbc95e6a6e79e332f65e176c5c0ce60788",
+        "bytes": 1703341,
+        "format": "PNG",
+        "width": 1440,
+        "height": 1438,
+        "controlled_source": ".vibelab/asset-preparation/sources/frame-39.png"
+      },
+      "transformations": [
+        {
+          "name": "frame_extraction",
+          "tool": "ffmpeg",
+          "input_sha256": "258927a9545f830893b4156f8e0de9eed61da7c05c59132bbf33d10df672c92a",
+          "output_sha256": "3c9426dfbabb43b5a25c21c43ac01ccbc95e6a6e79e332f65e176c5c0ce60788"
+        },
+        {
+          "name": "compose_blurred_backdrop_centered_capture_with_title",
+          "tool": "Pillow build_assets.py",
+          "input_sha256": "3c9426dfbabb43b5a25c21c43ac01ccbc95e6a6e79e332f65e176c5c0ce60788",
+          "output_sha256": "2877f7b7fecef1c25aeae97357198dccb15998eaa3129eacf302266b81ae3b8e"
+        }
+      ],
+      "required": {
+        "width": 2560,
+        "height": 1440,
+        "format": "PNG or JPEG",
+        "max_bytes": 5242880
+      },
+      "pending_outputs": [],
+      "final": {
+        "path": "assets/landscape.png",
+        "sha256": "2877f7b7fecef1c25aeae97357198dccb15998eaa3129eacf302266b81ae3b8e",
+        "bytes": 2240197,
+        "format": "PNG",
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    "detail_images": {
+      "role": "detail_images",
+      "acquisition_mode": "agent-captured",
+      "status": "final_validated",
+      "sources": [
+        {
+          "alias": "runtime-still-tutorial-take3",
+          "sha256": "6a38d1966644240dec27bc5c11f38a749f18b8bb7d51932ba154ea6caae6ad7d",
+          "bytes": 3702040,
+          "format": "PNG",
+          "width": 2160,
+          "height": 2158,
+          "controlled_source": ".vibelab/asset-preparation/sources/still-tutorial.png"
+        },
+        {
+          "alias": "runtime-still-reveal-take3",
+          "sha256": "ded6587530883b9465a51d24a9e7ee5122e8758791e0941f822cd8859fac763b",
+          "bytes": 4368818,
+          "format": "PNG",
+          "width": 2160,
+          "height": 2158,
+          "controlled_source": ".vibelab/asset-preparation/sources/still-reveal.png"
+        },
+        {
+          "alias": "runtime-frame-at-24s-from-demo-take3-raw",
+          "sha256": "96962cce8f406b895b8829eb046bc9b0a96c63bb58d4d0647e2dccd024e9b6ec",
+          "bytes": 1470802,
+          "format": "PNG",
+          "width": 1440,
+          "height": 1438,
+          "controlled_source": ".vibelab/asset-preparation/sources/frame-24.png"
+        },
+        {
+          "alias": "runtime-frame-at-36s-from-demo-take3-raw",
+          "sha256": "5691da45e36bf10e126a2372783465c986f1c439f2ae0218c6353ae08f594a57",
+          "bytes": 1554427,
+          "format": "PNG",
+          "width": 1440,
+          "height": 1438,
+          "controlled_source": ".vibelab/asset-preparation/sources/frame-36.png"
+        },
+        {
+          "alias": "runtime-still-climax-take3",
+          "sha256": "d7bce495d395bf1e9e2cae1ff05c921fb2e655890abd12e3d02304c410ca45c4",
+          "bytes": 4599324,
+          "format": "PNG",
+          "width": 2160,
+          "height": 2158,
+          "controlled_source": ".vibelab/asset-preparation/sources/still-crown.png"
+        }
+      ],
+      "transformations": [
+        {
+          "name": "frame_extraction_24s",
+          "tool": "ffmpeg",
+          "input_sha256": "258927a9545f830893b4156f8e0de9eed61da7c05c59132bbf33d10df672c92a",
+          "output_sha256": "96962cce8f406b895b8829eb046bc9b0a96c63bb58d4d0647e2dccd024e9b6ec"
+        },
+        {
+          "name": "frame_extraction_36s",
+          "tool": "ffmpeg",
+          "input_sha256": "258927a9545f830893b4156f8e0de9eed61da7c05c59132bbf33d10df672c92a",
+          "output_sha256": "5691da45e36bf10e126a2372783465c986f1c439f2ae0218c6353ae08f594a57"
+        },
+        {
+          "name": "compose_detail_1",
+          "tool": "Pillow build_assets.py",
+          "input_sha256": "6a38d1966644240dec27bc5c11f38a749f18b8bb7d51932ba154ea6caae6ad7d",
+          "output_sha256": "e64c2600f76b65787a5631ff5dba345d307982e9e46ca6a818f2b71977d037ae"
+        },
+        {
+          "name": "compose_detail_2",
+          "tool": "Pillow build_assets.py",
+          "input_sha256": "ded6587530883b9465a51d24a9e7ee5122e8758791e0941f822cd8859fac763b",
+          "output_sha256": "64a0fcbdd07d305a13b96c259548f19341ffa3e4365bf597f168015dbb0b311f"
+        },
+        {
+          "name": "compose_detail_3",
+          "tool": "Pillow build_assets.py",
+          "input_sha256": "96962cce8f406b895b8829eb046bc9b0a96c63bb58d4d0647e2dccd024e9b6ec",
+          "output_sha256": "112d330922f820d1a65f78e6a7cb6c95771a02299e222bdc562ebbb61e8f5bfa"
+        },
+        {
+          "name": "compose_detail_4",
+          "tool": "Pillow build_assets.py",
+          "input_sha256": "5691da45e36bf10e126a2372783465c986f1c439f2ae0218c6353ae08f594a57",
+          "output_sha256": "11925b9aa604b7d4d9df352e54949309f0fac7bdb3e38693e1d72f4abf01ef63"
+        },
+        {
+          "name": "compose_detail_5",
+          "tool": "Pillow build_assets.py",
+          "input_sha256": "d7bce495d395bf1e9e2cae1ff05c921fb2e655890abd12e3d02304c410ca45c4",
+          "output_sha256": "d11fb72cc3f5f8fc6f56e2addd5033dce1e860a8d0ae5e26b3e2fdda7109c5da"
+        }
+      ],
+      "slots": [
+        {
+          "slot": "detail-1",
+          "planned_subject": "开盒引导：红色礼盒与金环，提示双手拉开",
+          "status": "final_validated"
+        },
+        {
+          "slot": "detail-2",
+          "planned_subject": "星鲸登场与星讯三路 HUD",
+          "status": "final_validated"
+        },
+        {
+          "slot": "detail-3",
+          "planned_subject": "双星合击加分与发条伙伴",
+          "status": "final_validated"
+        },
+        {
+          "slot": "detail-4",
+          "planned_subject": "三路全亮，唤醒雪屋/列车/机器人并架起极光星桥",
+          "status": "final_validated"
+        },
+        {
+          "slot": "detail-5",
+          "planned_subject": "45 秒挑战高分时刻：北辰星冠点亮",
+          "status": "final_validated"
+        }
+      ],
+      "required": {
+        "width": 2560,
+        "height": 1440,
+        "format": "PNG or JPEG",
+        "count": {
+          "min": 1,
+          "max": 7,
+          "default": 5
+        },
+        "max_bytes_per_image": 5242880
+      },
+      "pending_outputs": [],
+      "final": [
+        {
+          "slot": "detail-1",
+          "path": "assets/detail-1.png",
+          "sha256": "e64c2600f76b65787a5631ff5dba345d307982e9e46ca6a818f2b71977d037ae",
+          "bytes": 2170640,
+          "format": "PNG",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "slot": "detail-2",
+          "path": "assets/detail-2.png",
+          "sha256": "64a0fcbdd07d305a13b96c259548f19341ffa3e4365bf597f168015dbb0b311f",
+          "bytes": 2524886,
+          "format": "PNG",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "slot": "detail-3",
+          "path": "assets/detail-3.png",
+          "sha256": "112d330922f820d1a65f78e6a7cb6c95771a02299e222bdc562ebbb61e8f5bfa",
+          "bytes": 1915271,
+          "format": "PNG",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "slot": "detail-4",
+          "path": "assets/detail-4.png",
+          "sha256": "11925b9aa604b7d4d9df352e54949309f0fac7bdb3e38693e1d72f4abf01ef63",
+          "bytes": 2024111,
+          "format": "PNG",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "slot": "detail-5",
+          "path": "assets/detail-5.png",
+          "sha256": "d11fb72cc3f5f8fc6f56e2addd5033dce1e860a8d0ae5e26b3e2fdda7109c5da",
+          "bytes": 2625152,
+          "format": "PNG",
+          "width": 2560,
+          "height": 1440
+        }
+      ]
+    },
+    "publish_video": {
+      "role": "publish_video",
+      "acquisition_mode": "agent-captured",
+      "status": "final_validated",
+      "source": {
+        "alias": "emulator-screenrecord-take3",
+        "format": "MP4",
+        "bytes": 30149881,
+        "sha256": "258927a9545f830893b4156f8e0de9eed61da7c05c59132bbf33d10df672c92a",
+        "controlled_source": ".vibelab/asset-preparation/raw/demo-take3-raw.mp4",
+        "width": 1440,
+        "height": 1438,
+        "duration_s": 47.265
+      },
+      "transformations": [
+        {
+          "name": "single_continuous_segment_6.5s_to_47.265s_16x9_canvas_app_music",
+          "tool": "ffmpeg",
+          "input_sha256": "258927a9545f830893b4156f8e0de9eed61da7c05c59132bbf33d10df672c92a",
+          "output_sha256": "eb23f4b8e96eae033bce3419348e75f9238ecb8389519139aa3c99018e6b851b"
+        }
+      ],
+      "required": {
+        "format": "MP4",
+        "max_bytes": 524288000,
+        "duration_s": {
+          "min": 30,
+          "max": 60
+        },
+        "resolution": "2560x1440",
+        "cover": {
+          "width": 2560,
+          "height": 1440,
+          "max_bytes": 5242880
+        }
+      },
+      "pending_outputs": [],
+      "final": {
+        "path": "assets/demo.mp4",
+        "sha256": "eb23f4b8e96eae033bce3419348e75f9238ecb8389519139aa3c99018e6b851b",
+        "bytes": 24939700,
+        "format": "MP4",
+        "width": 2560,
+        "height": 1440,
+        "duration_s": 40.767,
+        "fps": 30,
+        "video_codec": "h264",
+        "audio_codec": "aac"
+      },
+      "cover": {
+        "slot": "demo-cover",
+        "source": {
+          "alias": "runtime-frame-at-42s-from-demo-take3-raw",
+          "sha256": "a76fdffb3f3b4ba634a2c6ba995ab77fdc74ea9df20e738c362d6a433eb1fcf3",
+          "bytes": 1555448,
+          "format": "PNG",
+          "width": 1440,
+          "height": 1438,
+          "controlled_source": ".vibelab/asset-preparation/sources/frame-42.png"
+        },
+        "transformations": [
+          {
+            "name": "frame_extraction_42s",
+            "tool": "ffmpeg",
+            "input_sha256": "258927a9545f830893b4156f8e0de9eed61da7c05c59132bbf33d10df672c92a",
+            "output_sha256": "a76fdffb3f3b4ba634a2c6ba995ab77fdc74ea9df20e738c362d6a433eb1fcf3"
+          },
+          {
+            "name": "compose_cover_from_segment_frame",
+            "tool": "Pillow build_assets.py",
+            "input_sha256": "a76fdffb3f3b4ba634a2c6ba995ab77fdc74ea9df20e738c362d6a433eb1fcf3",
+            "output_sha256": "cb816455b196052f6f869942224d92dfa3271475892a5b1e52914fbe7b1bd3d3"
+          }
+        ],
+        "status": "final_validated",
+        "final": {
+          "slot": "demo-cover",
+          "path": "assets/demo-cover.png",
+          "sha256": "cb816455b196052f6f869942224d92dfa3271475892a5b1e52914fbe7b1bd3d3",
+          "bytes": 1949518,
+          "format": "PNG",
+          "width": 2560,
+          "height": 1440
+        }
+      }
+    }
+  }
+}

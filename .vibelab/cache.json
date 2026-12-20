@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "99ae043669c183a12f8845914282832b5e12eeab7e0335317cf39134e1d419c7": {
+      "uri": "tos-cn-i-1f2op84boi/bb3e6bf3-7ab8-4992-9417-908ee330500c.jpg",
+      "kind": "image",
+      "uploaded_at": "2026-12-16T09:20:09.143Z"
+    },
+    "2877f7b7fecef1c25aeae97357198dccb15998eaa3129eacf302266b81ae3b8e": {
+      "uri": "tos-cn-i-1f2op84boi/f8b98b41-6740-4e24-a8ed-bad9001fbb80.png",
+      "kind": "image",
+      "uploaded_at": "2026-12-16T09:20:10.800Z"
+    },
+    "e64c2600f76b65787a5631ff5dba345d307982e9e46ca6a818f2b71977d037ae": {
+      "uri": "tos-cn-i-1f2op84boi/7c497085-0b65-4947-a469-e0a4daf0638f.png",
+      "kind": "image",
+      "uploaded_at": "2026-12-16T09:20:11.823Z"
+    },
+    "64a0fcbdd07d305a13b96c259548f19341ffa3e4365bf597f168015dbb0b311f": {
+      "uri": "tos-cn-i-1f2op84boi/2870879a-c432-447e-9742-5f6b13fd06c6.png",
+      "kind": "image",
+      "uploaded_at": "2026-12-16T09:20:13.736Z"
+    },
+    "112d330922f820d1a65f78e6a7cb6c95771a02299e222bdc562ebbb61e8f5bfa": {
+      "uri": "tos-cn-i-1f2op84boi/9948de3d-5c9c-4068-9740-5bc8f397539a.png",
+      "kind": "image",
+      "uploaded_at": "2026-12-16T09:20:14.696Z"
+    },
+    "11925b9aa604b7d4d9df352e54949309f0fac7bdb3e38693e1d72f4abf01ef63": {
+      "uri": "tos-cn-i-1f2op84boi/6655636b-f698-43bc-95fb-06cfa3d964bc.png",
+      "kind": "image",
+      "uploaded_at": "2026-12-16T09:20:15.619Z"
+    },
+    "d11fb72cc3f5f8fc6f56e2addd5033dce1e860a8d0ae5e26b3e2fdda7109c5da": {
+      "uri": "tos-cn-i-1f2op84boi/3f9e90a7-65ea-40f5-8384-87c6e4f4cba9.png",
+      "kind": "image",
+      "uploaded_at": "2026-12-16T09:20:16.848Z"
+    },
+    "eb23f4b8e96eae033bce3419348e75f9238ecb8389519139aa3c99018e6b851b": {
+      "uri": "tos-cn-i-1f2op84boi/fa5a15e8-446f-44d6-8b52-2c24880b7ba8.mp4",
+      "kind": "video",
+      "uploaded_at": "2026-12-16T09:20:18.943Z"
+    },
+    "cb816455b196052f6f869942224d92dfa3271475892a5b1e52914fbe7b1bd3d3": {
+      "uri": "tos-cn-i-1f2op84boi/2a0cb38b-2893-42d5-8481-6de9b26a87c6.png",
+      "kind": "image",
+      "uploaded_at": "2026-12-16T09:20:20.127Z"
+    }
+  }
+}

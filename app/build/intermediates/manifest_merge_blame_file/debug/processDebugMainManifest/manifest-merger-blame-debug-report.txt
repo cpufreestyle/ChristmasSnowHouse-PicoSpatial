@@ -1,0 +1,232 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.trae.pico.christmas"
+4    android:versionCode="4"
+5    android:versionName="1.3" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="35"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="com.picovr.permission.HAND_TRACKING" />
+11-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:5:5-74
+11-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:5:22-72
+12
+13    <permission
+13-->[androidx.core:core:1.16.0] /Users/a1-6/.gradle/caches/8.13/transforms/9658666d4d2177665ac4fc1eee4c0ff9/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+14        android:name="com.trae.pico.christmas.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.16.0] /Users/a1-6/.gradle/caches/8.13/transforms/9658666d4d2177665ac4fc1eee4c0ff9/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.16.0] /Users/a1-6/.gradle/caches/8.13/transforms/9658666d4d2177665ac4fc1eee4c0ff9/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.trae.pico.christmas.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.16.0] /Users/a1-6/.gradle/caches/8.13/transforms/9658666d4d2177665ac4fc1eee4c0ff9/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.16.0] /Users/a1-6/.gradle/caches/8.13/transforms/9658666d4d2177665ac4fc1eee4c0ff9/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:6:5-37:19
+20        android:name="com.trae.pico.christmas.platform.SpatialApplication"
+20-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:11:9-52
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.16.0] /Users/a1-6/.gradle/caches/8.13/transforms/9658666d4d2177665ac4fc1eee4c0ff9/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+22        android:dataExtractionRules="@xml/data_extraction_rules"
+22-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:7:9-65
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:fullBackupContent="@xml/backup_rules"
+25-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:8:9-54
+26        android:icon="@mipmap/ic_spatial_launcher"
+26-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:9:9-51
+27        android:label="@string/app_name"
+27-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:10:9-41
+28        android:roundIcon="@mipmap/ic_spatial_launcher"
+28-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:12:9-56
+29        android:supportsRtl="true"
+29-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:13:9-35
+30        android:theme="@style/Theme.ChristmasSnowHouseTheme" >
+30-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:14:9-61
+31        <activity
+31-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:16:9-30:20
+32            android:name="com.trae.pico.christmas.platform.LaunchActivity"
+32-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:18:13-52
+33            android:exported="true"
+33-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:17:13-36
+34            android:theme="@style/Theme.ChristmasSnowHouseTheme" >
+34-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:19:13-65
+35            <intent-filter>
+35-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:20:13-23:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:21:17-68
+36-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:21:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:22:17-76
+38-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:22:27-74
+39            </intent-filter>
+40
+41            <meta-data
+41-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:24:13-26:45
+42                android:name="pico.spatial.stage.id"
+42-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:25:17-53
+43                android:value="WhaleRoom" />
+43-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:26:17-42
+44            <meta-data
+44-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:27:13-29:37
+45                android:name="pico.spatial.stage.style"
+45-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:28:17-56
+46                android:value="1" />
+46-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:29:17-34
+47        </activity>
+48
+49        <meta-data
+49-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:31:9-33:54
+50            android:name="icon.3d.list"
+50-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:32:13-40
+51            android:resource="@array/icon_3d_list" />
+51-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:33:13-51
+52        <meta-data
+52-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:34:9-36:55
+53            android:name="icon.sdf.list"
+53-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:35:13-41
+54            android:resource="@array/icon_sdf_list" />
+54-->/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-PicoSpatial/app/src/main/AndroidManifest.xml:36:13-52
+55
+56        <provider
+56-->[com.pico.spatial.ui:design:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/46b798fa331ff21542d0e241ae52cd0b/transformed/design-6.3.4/AndroidManifest.xml:18:9-22:40
+57            android:name="com.pico.spatial.ui.design.SpatialUIProvider"
+57-->[com.pico.spatial.ui:design:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/46b798fa331ff21542d0e241ae52cd0b/transformed/design-6.3.4/AndroidManifest.xml:19:13-72
+58            android:authorities="com.trae.pico.christmas.com.pico.spatial.ui.design.SpatialUIProvider"
+58-->[com.pico.spatial.ui:design:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/46b798fa331ff21542d0e241ae52cd0b/transformed/design-6.3.4/AndroidManifest.xml:20:13-96
+59            android:enabled="true"
+59-->[com.pico.spatial.ui:design:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/46b798fa331ff21542d0e241ae52cd0b/transformed/design-6.3.4/AndroidManifest.xml:21:13-35
+60            android:exported="false" />
+60-->[com.pico.spatial.ui:design:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/46b798fa331ff21542d0e241ae52cd0b/transformed/design-6.3.4/AndroidManifest.xml:22:13-37
+61
+62        <activity
+62-->[com.pico.spatial.ui:platform:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/3da4540637443c4fb3c8871ecbf9b6cc/transformed/platform-6.3.4/AndroidManifest.xml:18:9-21:40
+63            android:name="com.pico.spatial.ui.platform.stub.SpatialStubActivity"
+63-->[com.pico.spatial.ui:platform:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/3da4540637443c4fb3c8871ecbf9b6cc/transformed/platform-6.3.4/AndroidManifest.xml:19:13-81
+64            android:configChanges="screenLayout|screenSize|smallestScreenSize|orientation|keyboard|keyboardHidden"
+64-->[com.pico.spatial.ui:platform:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/3da4540637443c4fb3c8871ecbf9b6cc/transformed/platform-6.3.4/AndroidManifest.xml:20:13-115
+65            android:exported="false" />
+65-->[com.pico.spatial.ui:platform:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/3da4540637443c4fb3c8871ecbf9b6cc/transformed/platform-6.3.4/AndroidManifest.xml:21:13-37
+66
+67        <meta-data
+67-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:18:9-20:33
+68            android:name="pico.spatial.isspatial"
+68-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:19:13-50
+69            android:value="1" />
+69-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:20:13-30
+70        <meta-data
+70-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:21:9-23:37
+71            android:name="pico.spatial.sdk_version_string"
+71-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:22:13-59
+72            android:value="6.3.4" />
+72-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:23:13-34
+73        <meta-data
+73-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:24:9-26:33
+74            android:name="pico.spatial.sdk_version_major"
+74-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:25:13-58
+75            android:value="6" />
+75-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:26:13-30
+76        <meta-data
+76-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:27:9-29:33
+77            android:name="pico.spatial.sdk_version_minor"
+77-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:28:13-58
+78            android:value="3" />
+78-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:29:13-30
+79        <meta-data
+79-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:30:9-32:33
+80            android:name="pico.spatial.sdk_version_patch"
+80-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:31:13-58
+81            android:value="4" />
+81-->[com.pico.spatial.core:core:6.3.4] /Users/a1-6/.gradle/caches/8.13/transforms/2e80c7e23180ae95d1711f295517e69b/transformed/core-6.3.4/AndroidManifest.xml:32:13-30
+82
+83        <activity
+83-->[androidx.compose.ui:ui-tooling-android:1.10.4] /Users/a1-6/.gradle/caches/8.13/transforms/4d50d8203bb7e1301258a8329e4db14f/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+84            android:name="androidx.compose.ui.tooling.PreviewActivity"
+84-->[androidx.compose.ui:ui-tooling-android:1.10.4] /Users/a1-6/.gradle/caches/8.13/transforms/4d50d8203bb7e1301258a8329e4db14f/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+85            android:exported="true" />
+85-->[androidx.compose.ui:ui-tooling-android:1.10.4] /Users/a1-6/.gradle/caches/8.13/transforms/4d50d8203bb7e1301258a8329e4db14f/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+86
+87        <provider
+87-->[androidx.emoji2:emoji2:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/b7ac3f799ede18d4311e79db69d96afc/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+88            android:name="androidx.startup.InitializationProvider"
+88-->[androidx.emoji2:emoji2:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/b7ac3f799ede18d4311e79db69d96afc/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+89            android:authorities="com.trae.pico.christmas.androidx-startup"
+89-->[androidx.emoji2:emoji2:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/b7ac3f799ede18d4311e79db69d96afc/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+90            android:exported="false" >
+90-->[androidx.emoji2:emoji2:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/b7ac3f799ede18d4311e79db69d96afc/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+91            <meta-data
+91-->[androidx.emoji2:emoji2:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/b7ac3f799ede18d4311e79db69d96afc/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+92                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+92-->[androidx.emoji2:emoji2:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/b7ac3f799ede18d4311e79db69d96afc/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+93                android:value="androidx.startup" />
+93-->[androidx.emoji2:emoji2:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/b7ac3f799ede18d4311e79db69d96afc/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+94            <meta-data
+94-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/a1-6/.gradle/caches/8.13/transforms/115b791e4beced4c3a5785d15a81d8a3/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+95-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/a1-6/.gradle/caches/8.13/transforms/115b791e4beced4c3a5785d15a81d8a3/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+96                android:value="androidx.startup" />
+96-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/a1-6/.gradle/caches/8.13/transforms/115b791e4beced4c3a5785d15a81d8a3/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+97            <meta-data
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+99                android:value="androidx.startup" />
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+100        </provider>
+101
+102        <uses-library
+102-->[androidx.window:window:1.5.0] /Users/a1-6/.gradle/caches/8.13/transforms/3c01efc706447038444058a30a66deb9/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+103            android:name="androidx.window.extensions"
+103-->[androidx.window:window:1.5.0] /Users/a1-6/.gradle/caches/8.13/transforms/3c01efc706447038444058a30a66deb9/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+104            android:required="false" />
+104-->[androidx.window:window:1.5.0] /Users/a1-6/.gradle/caches/8.13/transforms/3c01efc706447038444058a30a66deb9/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+105        <uses-library
+105-->[androidx.window:window:1.5.0] /Users/a1-6/.gradle/caches/8.13/transforms/3c01efc706447038444058a30a66deb9/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+106            android:name="androidx.window.sidecar"
+106-->[androidx.window:window:1.5.0] /Users/a1-6/.gradle/caches/8.13/transforms/3c01efc706447038444058a30a66deb9/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+107            android:required="false" />
+107-->[androidx.window:window:1.5.0] /Users/a1-6/.gradle/caches/8.13/transforms/3c01efc706447038444058a30a66deb9/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+108
+109        <receiver
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+110            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+111            android:directBootAware="false"
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+112            android:enabled="true"
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+113            android:exported="true"
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+114            android:permission="android.permission.DUMP" >
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+116                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+119                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+120            </intent-filter>
+121            <intent-filter>
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+122                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+123            </intent-filter>
+124            <intent-filter>
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+125                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/a1-6/.gradle/caches/8.13/transforms/54b46322f37f9bfa5a4467e1b5bd3993/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+126            </intent-filter>
+127        </receiver>
+128    </application>
+129
+130</manifest>
