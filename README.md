@@ -94,14 +94,17 @@ unzip -l app/build/outputs/apk/debug/app-debug.apk | grep "assets/models"
 - **已上架（2026-12-16）**：应用「圣诞雪屋：星鲸奇遇」通过 PICO Vibe Lab 审核并上线（版本 1.2）。
 - **1.3 审核中（2026-12-18 提交）**：星鲸摆尾稳定（机器人移至轨道外侧，PR #4）+ 冬夜光影 / 金属反射 / 指尖星尘（PR #3，glb 冲突手工合成）。提交 SHA `5f7e8a7`，审核通过后自动替换线上 1.2。
 - **待处理 PR #6**：`fix/pico-device-gift-open` 修复 PICO B3110 真机无法开盒（注视就绪后触碰礼盒直接开盒、拉环判定放宽至约 9.7cm，并补充开盒诊断日志）；当前与 main 存在冲突，尚未合并。
-- **源码已同步**：专属应用图标、Vibe Lab 1.2/1.3 配置与 `.gitignore` 已推送至 `origin/main`（`b68796c`，后续至 `18e14be`）。
+- **源码已同步**：专属应用图标、Vibe Lab 1.2/1.3 配置与 `.gitignore` 已推送至 `origin/main`（`b68796c`，后续至 `263c9a4`）。
+- **Vibe Lab 1.3 已通过审核并上线**（2026-12-20 确认，线上版本 1.3，1.2 下线）——上架闭环完成。
+- **Space Program 2026 已提交**（网页端，12-19 截止前），提交说明见 `docs/SPACE-PROGRAM-SUBMISSION.md`。
+- **传播期已启动**（12-20 ~ 01-05）：统一话题 #PICO×TRAE 圣诞空间奇境；四平台文案与检查清单见 `docs/SOCIAL-PLAN.md`。竖版视频已重导出 `release/social-vertical-1080x1920.mp4`（1080×1920、32s、21.6MB）+ 封面帧 `release/cover-vertical.jpg`（礼物迸发+星鲸跃出瞬间）。
 - PICO Spatial 版：PICO 模拟器已跑通；APK 中 6 个 GLB 打包确认通过。PICO B3110 真机手追正常；PR #6 的真机开盒修复（触碰开盒 0.21m + 拉环判定 0.16→0.19m）已移植至 main（`6f8339e`，PR 已关闭），待连接 PICO 真机复验开盒、透视与性能。
 - Space Program 2026 提交材料已就绪：`docs/SPACE-PROGRAM-SUBMISSION.md`（六大评分维度自述），README 已补英文简介与二次开发指南；待网页端提交（12-19 09:00 截止）。
 - Unity / Quest 3 版：已拆分至独立仓库，最新状态见其 README；2026-12-15 真机复验通过（B/Y 菜单、捏合与手柄拖动、多轴旋转、松手泊车）。
 - 圣诞树材质已定稿：`Unlit/Texture` 原色贴图，离线渲染核验通过，与场景平涂风格一致。
 - 演示视频已录（demo-take3），社媒竖版 1080×1920 已导出：`release/social-vertical-1080x1920.mp4`（47 秒，12-20 传播期可直接使用）。
 - 已知遗留（本仓库 / Spatial 版）：6 个机甲模型在真机上呈单色，需后续修复材质以还原礼物色。
-- 待办（本仓库）：连接 PICO 真机复验触碰开盒与拉环判定；修复机甲真机单色材质；12-20 起社媒传播发布首批视频。
+- 待办（本仓库）：连接 PICO 真机复验触碰开盒与拉环判定；修复机甲真机单色材质；雪花粒子方案同步（Kotlin 版 64 片实体 → 三层粒子）；发布后跟踪各平台播放数据。
 
 ## 安全提醒
 
