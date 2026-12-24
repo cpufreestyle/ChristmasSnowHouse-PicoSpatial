@@ -10,9 +10,23 @@
 
 | 素材 | 状态 |
 | --- | --- |
-| 竖版 1080×1920 | ✅ 已重导出 `release/social-vertical-1080x1920.mp4`（32s），上传用副本 `~/Downloads/christmas-vertical.mp4` + 封面 `~/Downloads/christmas-cover.jpg` |
+| 竖版 1080×1920（无解说） | ✅ `release/social-vertical-1080x1920.mp4`（32s），上传副本 `~/Downloads/christmas-vertical.mp4` + 封面 `~/Downloads/christmas-cover.jpg` |
+| 竖版 1080×1920（真人音色解说） | ✅ **实际发布用此版** `release/social-vertical-vo.mp4`（32s），上传副本 `~/Downloads/christmas-vertical-vo.mp4` |
 | demo/guide.mp4 | ✅ 720×1280 竖屏 32s，备用源 |
 | B 站横版 | ❌ 未制作，首发用竖版 |
+| 解说配音 | ✅ CosyVoice3 音色克隆（参考音 `space pro 比赛/refvoice.wav`），26.76s；背景音乐压低至 22%（人声 -13.2dB / 背景 -25.4dB） |
+
+解说口播稿（26.76s，正好覆盖视频主体）：
+
+> 圣诞夜，客厅里凭空出现一个红色礼盒。捏住两边金环向外一拉，盒子开了，里面是一整片星空。捏起星星扔出去，一条星鲸从房间游过。继续投喂，小雪屋亮灯，小火车开动，发条机器人也醒了。这个 MR 应用全程用 V2Fun 帮助创作，PICO Vibe Lab 搜圣诞雪屋。
+
+混音命令（可从无解说版复现）：
+
+```bash
+ffmpeg -y -v error -i release/social-vertical-1080x1920.mp4 -i .tmp-upload/vo/narration.wav \
+  -filter_complex "[0:a]volume=0.22[bg];[1:a]adelay=1200|1200,volume=1.9,highpass=f=90[vo];[bg][vo]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aout]" \
+  -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 192k -shortest release/social-vertical-vo.mp4
+```
 
 发布顺序建议：小红书 → 抖音 → B 站 → 视频号（需微信扫码）。
 
@@ -63,14 +77,25 @@
 
 ## 发布检查清单
 
-- [ ] 话题标签完整且一致：#PICO×TRAE 圣诞空间奇境（四平台同款）
-- [ ] 视频画面中能识别出本作品（红礼盒+星星+星鲸任一要素清晰可见）
-- [ ] 简介附 Vibe Lab 下载指引（搜「圣诞雪屋」）
-- [ ] 发布后记录各平台链接，便于后续合并统计播放量
+- [x] 话题标签完整且一致：#PICO×TRAE 圣诞空间奇境（四平台同款）
+- [x] 视频画面中能识别出本作品（红礼盒+星星+星鲸任一要素清晰可见）
+- [x] 简介附 Vibe Lab 下载指引（搜「圣诞雪屋」）
+- [x] 发布后记录各平台链接，便于后续合并统计播放量
+- [x] 全平台统一使用带真人音色解说的版本
 
 ## 发布记录
 
-- 小红书：https://www.xiaohongshu.com/explore/6b2d02c40000000006025b5e （2026-12-24 19:32 已发布，标题/正文待更新为午夜玩具奇遇版）
-- 抖音：
-- B 站：
-- 视频号：
+| 平台 | 链接 / 标识 | 时间 | 状态 |
+| --- | --- | --- | --- |
+| 抖音 | https://www.douyin.com/video/7722962280098352422 | 2026-12-25 03:58 | 已发布，审核中 |
+| 视频号 | 账号 MichaelQiu6712（视频号助手 → 视频管理） | 2026-12-25 | 已发表 |
+| B 站 | https://www.bilibili.com/video/BV1DWSazSEGn/ | 2026-12-25 04:30 | 转码完成，审核中（稿件 94） |
+| 小红书 | https://www.xiaohongshu.com/explore/6b2d02c40000000006025b5e | 2026-12-24 19:32 发布，12-25 换视频 | 审核中（标题/正文/封面已更新） |
+
+发布说明：
+
+- 抖音、视频号、B 站、小红书均使用带解说版竖版视频；B 站为竖版首发（横版未制作）。
+- 抖音发布触发短信风控，已通过手机验证完成。
+- B 站投稿设置：创作声明「含AI生成内容」；分区「游戏」；标签 PICO / 空间应用 / 手势交互 / MR；封面取自动推荐帧。
+- 视频号短标题：「客厅里出现了一个红色礼盒」。
+- 小红书发布触发扫码验证，已通过手机扫码完成；笔记更新后需重新过审。
