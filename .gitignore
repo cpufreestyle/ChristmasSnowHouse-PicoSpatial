@@ -60,3 +60,6 @@ __pycache__/
 .vibelab/
 /assets/
 /.trae/
+
+# 临时上传/配音工作目录
+.tmp-upload/
